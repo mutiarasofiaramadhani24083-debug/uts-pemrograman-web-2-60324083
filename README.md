@@ -15,7 +15,7 @@ Aplikasi web sederhana ini dibangun menggunakan PHP dan MySQL dengan memanfaatka
 3. Buka browser (Chrome/Edge) lalu ketik: `http://localhost/phpmyadmin`
 4. Buat database baru dengan nama: `uts_perpustakaan_60324083`
 5. Klik database yang baru dibuat tersebut, lalu pilih menu **Import**.
-6. Klik tombol **Choose File**, lalu cari dan pilih file `database_backup.sql` yang ada di dalam folder project ini. Setelah itu scroll ke bawah dan klik tombol **Import** (atau Go/Kirim).
+6. Klik tombol **Choose File**, lalu cari dan pilih file `uts_perpustakaan_60324083.sql` yang ada di dalam folder project ini. Setelah itu scroll ke bawah dan klik tombol **Import** (atau Go/Kirim).
 7. Setelah selesai, buka tab baru di browser dan jalankan aplikasi dengan mengetik: 
    `http://localhost/uts_perpustakaan_60324083`
 
@@ -23,7 +23,7 @@ Aplikasi web sederhana ini dibangun menggunakan PHP dan MySQL dengan memanfaatka
 uts_perpustakaan_60324083/
 ├── config/
 │   └── database.php       
-├── database_backup.sql    
+├── uts_perpustakaan_60324083.sql    
 ├── index.php             
 ├── create.php            
 ├── edit.php              
